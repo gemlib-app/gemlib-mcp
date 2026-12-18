@@ -2,7 +2,7 @@
   "name": "gemlib-mcp",
   "version": "1.0.0",
   "description": "Local stdio MCP server launcher for Gemlib — give Claude Code, Cursor, Codex, Antigravity, and other AI agents access to your local digital resource library (211 tools, zero open network ports).",
-  "mcpName": "app.gemlib/mcp",
+  "mcpName": "io.github.gemlib-app/mcp",
   "type": "module",
   "license": "MIT",
   "bin": {

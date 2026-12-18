@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "app.gemlib/mcp",
+  "name": "io.github.gemlib-app/mcp",
   "title": "Gemlib Local Resource Library",
   "description": "Local-first stdio MCP server (211 tools) for media, fonts, 3D, notes, prompts, skills & code.",
   "status": "active",
