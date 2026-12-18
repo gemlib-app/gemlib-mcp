@@ -3,7 +3,7 @@
   "name": "io.github.gemlib-app/mcp",
   "title": "Gemlib Local Resource Library",
   "description": "Local-first stdio MCP server (211 tools) for media, fonts, 3D, notes, prompts, skills & code.",
-  "status": "active",
+  "websiteUrl": "https://gemlib.app/ai-agents",
   "repository": {
     "url": "https://github.com/gemlib-app/gemlib-mcp",
     "source": "github"
@@ -11,19 +11,19 @@
   "version": "1.0.0",
   "packages": [
     {
-      "registry_type": "npm",
-      "registry_base_url": "https://registry.npmjs.org",
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "gemlib-mcp",
       "version": "1.0.0",
       "transport": {
         "type": "stdio"
       },
-      "environment_variables": [
+      "environmentVariables": [
         {
           "name": "GEMLIB_BIN",
           "description": "Optional explicit path to the local gemlib core executable (auto-detected on macOS and Windows by default).",
-          "is_required": false,
-          "is_secret": false
+          "isRequired": false,
+          "isSecret": false
         }
       ]
     }
