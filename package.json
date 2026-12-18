@@ -1,0 +1,41 @@
+{
+  "name": "gemlib-mcp",
+  "version": "1.0.0",
+  "description": "Local stdio MCP server launcher for Gemlib — give Claude Code, Cursor, Codex, Antigravity, and other AI agents access to your local digital resource library (211 tools, zero open network ports).",
+  "mcpName": "app.gemlib/mcp",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "gemlib-mcp": "./bin/gemlib-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "gemlib",
+    "local-first",
+    "digital-asset-management",
+    "obsidian",
+    "prompts",
+    "agent-skills",
+    "claude-code",
+    "cursor",
+    "codex"
+  ],
+  "homepage": "https://gemlib.app/ai-agents",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gemlib-app/gemlib-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gemlib-app/gemlib-community/issues"
+  }
+}
