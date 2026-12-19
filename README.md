@@ -1,5 +1,7 @@
 # Gemlib MCP Server (`gemlib-mcp`)
 
+[![Glama MCP Server](https://glama.ai/mcp/servers/gemlib-app/gemlib-mcp/badge.svg)](https://glama.ai/mcp/servers/gemlib-app/gemlib-mcp)
+
 > **One local library for every digital resource — managed by you, or by your AI agents.**
 
 `gemlib-mcp` is the official open-source (MIT) stdio launcher for **Gemlib's built-in local MCP server**. It gives AI coding and productivity agents—including **Claude Code, Claude Desktop, Cursor, Codex CLI, Antigravity, Kiro CLI, Windsurf, and Zed**—direct access to **211 structured local tools** across your images, videos, audio, fonts, 3D models, design files, Markdown notes (Obsidian round-trip), prompts, Agent Skills, `DESIGN.md` specs, code snippets, GitHub repositories, shell commands, and bookmarks.
